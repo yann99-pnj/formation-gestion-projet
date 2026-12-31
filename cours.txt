@@ -5,7 +5,7 @@ but: Dire ce qu'est un projet, et ce qui le fait échouer.
 prep: Rien. Une expérience de travail en groupe aide.
 @sim hero
 Allonge le logiciel (G) d'un jour, puis de six. **Les cinq premiers jours ne coûtent rien, le sixième retarde tout.** Allonge ensuite la livraison (C) d'un seul jour : la fin recule aussitôt. Toute la planification tient dans cette différence.
-Ce robot livreur, onze tâches et 40 000 DH, servira d'exemple partout.
+Ce robot livreur, onze tâches et 40 000 DH, servira d'exemple partout.
 @table   | Projet | Travail courant
 Durée | Un début, une fin | Répété
 Résultat | Unique | Toujours le même
@@ -13,19 +13,19 @@ Incertitude | Forte au début | Faible
 Exemple | Concevoir le robot | Le recharger chaque soir
 @end
 ## Trois contraintes liées
-**Périmètre** (ce qu'on livre), **délai**, **coût**. Si l'une bouge, une autre suit. Le client qui demande « plus de fonctions, même date, même prix » demande en fait autre chose : moins de **qualité**, ou des nuits blanches.
-> Demande toujours : « Si on ne peut pas tout avoir, qu'est-ce qui cède en premier ? » La réponse change tout le plan. Un robot pour un salon peut perdre une fonction, jamais un jour.
+**Périmètre** (ce qu'on livre), **délai**, **coût**. Si l'une bouge, une autre suit. Le client qui demande « plus de fonctions, même date, même prix » demande en fait autre chose : moins de **qualité**, ou des nuits blanches.
+> Demande toujours : « Si on ne peut pas tout avoir, qu'est-ce qui cède en premier ? » La réponse change tout le plan. Un robot pour un salon peut perdre une fonction, jamais un jour.
 ## Les étapes
 @flow Cadrer::pourquoi, pour qui | Planifier::quoi, quand | Réaliser::faire | Suivre::mesurer, corriger | Clôturer::livrer, apprendre
 **Changer d'avis coûte de plus en plus cher.** Un trait sur un plan est gratuit. Le même changement sur une pièce usinée se paie en jours. C'est pourquoi le cadrage mérite du temps.
-? Entretenir les robots d'une usine : projet ou non ? | Non : c'est répété et sans fin. Mais « installer un système de maintenance prédictive » en est un.
+? Entretenir les robots d'une usine : projet ou non ? | Non : c'est répété et sans fin. Mais « installer un système de maintenance prédictive » en est un.
 ? Le client avance la date de trois semaines. Tes réponses possibles ? | Réduire le périmètre, ajouter des moyens sur le chemin critique, prendre plus de risques et le dire, ou refuser. Accepter sans rien changer n'est pas une réponse.
 # cadrer | Cadrer | Le besoin, les gens, la charte
-lead: « On veut un robot livreur. » Pour qui ? Qui porte quoi, où, combien de fois par jour ? Un projet mal cadré peut être parfaitement exécuté, et ne servir à personne.
+lead: « On veut un robot livreur. » Pour qui ? Qui porte quoi, où, combien de fois par jour ? Un projet mal cadré peut être parfaitement exécuté, et ne servir à personne.
 but: Écrire un objectif vérifiable et une charte d'une page.
 prep: Un projet.
 ## Du souhait au besoin
-Une solution n'est pas un besoin. « Il faut un robot » est une solution. Demande **pourquoi**, plusieurs fois :
+Une solution n'est pas un besoin. « Il faut un robot » est une solution. Demande **pourquoi**, plusieurs fois :
 @flow Un robot livreur::pourquoi ? | Les bacs arrivent en retard::pourquoi ? | Le cariste fait 40 trajets::pourquoi ? | Le stock est à 200 m
 Peut-être que déplacer le stock suffit. Mieux vaut le découvrir maintenant.
 ## Un objectif vérifiable
@@ -53,11 +53,11 @@ Qui décide      : Mme Alaoui (arbitrages), chef de projet (le reste)
 Hypothèses      : Wi-Fi partout, sol sec
 Gros risques    : délai des composants, salle d'essais
 @end
-> La ligne la plus utile est **« hors périmètre »**. Elle évite la dispute de la dernière semaine : « mais je croyais que… »
-? Rends vérifiable : « le robot doit être rapide et fiable ». | Par exemple : « un trajet de 60 m en moins de 2 min, 98 trajets réussis sur 100, mesurés sur deux jours ».
+> La ligne la plus utile est **« hors périmètre »**. Elle évite la dispute de la dernière semaine : « mais je croyais que… »
+? Rends vérifiable : « le robot doit être rapide et fiable ». | Par exemple : « un trajet de 60 m en moins de 2 min, 98 trajets réussis sur 100, mesurés sur deux jours ».
 ? Écris deux exclusions pour une application de réservation de salles. | Par exemple : pas de paiement en ligne ; pas de version hors connexion.
 # decouper | Découper | L'arbre des livrables
-lead: Personne ne sait estimer « un robot ». Tout le monde sait estimer « dessiner le support moteur ». Découper, c'est transformer une peur en liste.
+lead: Personne ne sait estimer « un robot ». Tout le monde sait estimer « dessiner le support moteur ». Découper, c'est transformer une peur en liste.
 but: Construire un WBS et y accrocher un budget.
 prep: Cadrer.
 Le **WBS** découpe le résultat, pas le temps. Chaque niveau contient **exactement** le niveau du dessous : rien d'oublié, rien en double.
@@ -66,13 +66,13 @@ Le **WBS** découpe le résultat, pas le temps. Chaque niveau contient **exactem
 - Il produit quelque chose qu'on peut montrer.
 - Une seule personne en répond.
 - Il tient entre un jour et deux semaines.
-- On sait dire « fini » sans discuter.
-Nomme-le par un **résultat** (« carte de puissance testée »), pas par une activité (« travailler sur l'électronique »).
+- On sait dire « fini » sans discuter.
+Nomme-le par un **résultat** (« carte de puissance testée »), pas par une activité (« travailler sur l'électronique »).
 > Les oubliés habituels : achats, documentation, essais, corrections après essais, formation des utilisateurs, réunions. Ajoute une branche **Pilotage** : ce travail existe, qu'on le chiffre ou non.
-## Définir « fini »
-« Fini à 90 % » dure souvent aussi longtemps que tout le reste. Écris donc le critère : *le code est relu, testé sur le robot, et la notice est à jour*. Avant cela, c'est zéro.
-? « Programmer » est-il un bon lot ? | Non : sans fin ni livrable. « Évitement d'obstacle validé sur dix parcours » en est un.
-? Découpe « organiser un concours de robots » en cinq branches. | Par exemple : lieu et matériel, règlement et arbitrage, inscriptions, communication, budget et partenaires.
+## Définir « fini »
+« Fini à 90 % » dure souvent aussi longtemps que tout le reste. Écris donc le critère : *le code est relu, testé sur le robot, et la notice est à jour*. Avant cela, c'est zéro.
+? « Programmer » est-il un bon lot ? | Non : sans fin ni livrable. « Évitement d'obstacle validé sur dix parcours » en est un.
+? Découpe « organiser un concours de robots » en cinq branches. | Par exemple : lieu et matériel, règlement et arbitrage, inscriptions, communication, budget et partenaires.
 
 @part Planifier | Du réseau de tâches à une date honnête.
 # chemin | Chemin critique | Les tâches qui n'ont pas le droit de glisser
@@ -108,7 +108,7 @@ prep: Chemin critique.
 - Une tâche critique a-t-elle bougé ?
 - Qui a deux barres en même temps ?
 ## Les jalons
-Un **jalon** est un événement de durée nulle : « composants reçus », « premier trajet réussi ». Oui ou non, sans pourcentage. Cinq ou six suffisent, et ce sont eux que la direction regarde.
+Un **jalon** est un événement de durée nulle : « composants reçus », « premier trajet réussi ». Oui ou non, sans pourcentage. Cinq ou six suffisent, et ce sont eux que la direction regarde.
 > Un Gantt de 200 lignes ne se lit pas, et personne ne le met à jour. Détaille les trois prochaines semaines, garde le reste en gros blocs : c'est la **planification par vagues**.
 @table Outil | Pour
 Papier, post-it | Trouver les dépendances à plusieurs. Le meilleur début
@@ -135,7 +135,7 @@ Dix équipes finissent chacune à l'heure une fois sur deux. L'assemblage attend
 ## Mieux estimer
 Demande à celui qui fera. Compare à un projet passé. Demande la durée pessimiste **d'abord** : le premier nombre prononcé influence tous les suivants. À plusieurs, chacun écrit son chiffre avant d'en parler.
 ? $a=4$, $m=6$, $b=14$ : moyenne et écart-type ? | $(4+24+14)/6 = 7$ jours, et $10/6 \approx 1{,}7$ jour.
-? Ton chef veut « une date, pas une courbe ». Que dis-tu ? | « Le 63e jour, tenu à 80 %. Le 57e, une chance sur deux. Laquelle veux-tu annoncer ? »
+? Ton chef veut « une date, pas une courbe ». Que dis-tu ? | « Le 63e jour, tenu à 80 %. Le 57e, une chance sur deux. Laquelle veux-tu annoncer ? »
 # ressources | Les ressources | Quand il manque du monde
 lead: Le plan suppose que tout le monde est toujours libre. Dans la vraie vie, une même personne soude, code et tient le fer de l'autre.
 but: Repérer une surcharge et la lisser.
@@ -152,7 +152,7 @@ Ces règles simples donnent un bon plan, pas forcément le meilleur : le problè
 ? Une personne à 50 % sur deux projets : combien vaut-elle sur chacun ? | Moins de 50 % : changer de sujet coûte à chaque fois. Compte plutôt 40 %.
 ? Combien de paires à huit personnes ? | $8 \times 7 / 2 = 28$.
 # accelerer | Accélérer | Où payer pour gagner un jour
-lead: Un jour de moins coûte 200 DH ou 1 600 DH, selon celui qu'on achète. Et parfois, on paie pour rien.
+lead: Un jour de moins coûte 200 DH ou 1 600 DH, selon celui qu'on achète. Et parfois, on paie pour rien.
 but: Choisir les tâches à compresser.
 prep: Chemin critique.
 Deux façons de gagner du temps : **payer** (heures supplémentaires, livraison express), ou **chevaucher** des tâches qui devaient se suivre, avec le risque de refaire.
@@ -174,7 +174,7 @@ prep: Cadrer.
 = VAN = \sum_{k=0}^{n} \frac{F_k}{(1+i)^k} \qquad VAN(TRI) = 0
 $F_k$ est le flux de l'année $k$ : négatif quand on investit, positif quand on gagne. $i$ est le taux d'actualisation, ce que l'argent rapporterait ailleurs.
 @code 11_rentable.py
-À 8 %, la ligne complète gagne. À 15 %, elle **perd** 125 000 DH et le petit convoyeur passe devant. Le classement dépend du taux : demande toujours lequel a été choisi, et par qui.
+À 8 %, la ligne complète gagne. À 15 %, elle **perd** 125 000 DH et le petit convoyeur passe devant. Le classement dépend du taux : demande toujours lequel a été choisi, et par qui.
 @table Critère | Dit | Oublie
 VAN | La richesse créée | La taille du pari
 TRI | Le rendement | Les montants : 50 % de peu reste peu
@@ -183,7 +183,7 @@ Délai de retour | Quand on se rembourse | Tout ce qui vient après
 > Un calcul de rentabilité est une suite d'hypothèses. Teste la plus fragile : ici, **18 % de gains en moins** suffisent à perdre de l'argent. Et compte tout : maintenance, formation, arrêt de production pendant l'installation.
 ## Le budget
 Coûts **directs** (pièces, heures du projet) et **indirects** (locaux, électricité). **Fixes** ou **variables**. N'oublie pas le temps de l'équipe, même quand personne ne le facture. Ajoute une **réserve pour risques connus**, calculée à la leçon suivante.
-? On dépense 1 000 et on reçoit 600 par an pendant deux ans. VAN à 10 % ? | $-1000 + 600/1{,}1 + 600/1{,}21 = 41$. Rentable, de peu.
+? On dépense 1 000 et on reçoit 600 par an pendant deux ans. VAN à 10 % ? | $-1000 + 600/1{,}1 + 600/1{,}21 = 41$. Rentable, de peu.
 ? Deux projets exclusifs : VAN 100 et TRI 40 %, ou VAN 300 et TRI 20 %. Lequel ? | Le second, si l'argent est disponible : il crée plus de richesse.
 # risques | Les risques | Prévoir au lieu de réagir
 lead: Un problème est un risque qu'on n'a pas voulu regarder. En gros, quatre projets sur cinq rencontreront au moins un de ceux de la liste ci-dessous.
@@ -202,18 +202,18 @@ Accepter | Ne rien faire, mais garder une réserve
 @end
 > **Le calcul moyen n'est pas toute la vérité.** Le départ d'un membre arrive une fois sur dix, mais il peut tuer le projet. Pour ce qui serait une catastrophe, prends la parade même si la moyenne dit non. Et pour ce qui peut blesser quelqu'un, on ne calcule pas : on supprime le danger.
 ## Un registre vivant
-Chaque risque a un **propriétaire** et un **signe d'alerte** (« pas de numéro de suivi sous cinq jours »). Relis la liste toutes les deux semaines, dix minutes. Un registre écrit une fois et rangé ne protège de rien.
-? $P = 25$ %, coût 8 000 DH. Une parade à 700 DH ramène $P$ à 10 %. Utile ? | On passe de 2 000 à 800 DH attendus : 1 200 gagnés pour 700. Oui.
-? Donne un signe d'alerte pour « la salle d'essais sera occupée ». | Aucune réservation confirmée trois semaines avant.
+Chaque risque a un **propriétaire** et un **signe d'alerte** (« pas de numéro de suivi sous cinq jours »). Relis la liste toutes les deux semaines, dix minutes. Un registre écrit une fois et rangé ne protège de rien.
+? $P = 25$ %, coût 8 000 DH. Une parade à 700 DH ramène $P$ à 10 %. Utile ? | On passe de 2 000 à 800 DH attendus : 1 200 gagnés pour 700. Oui.
+? Donne un signe d'alerte pour « la salle d'essais sera occupée ». | Aucune réservation confirmée trois semaines avant.
 # valeur | La valeur acquise | En retard ? Trop cher ? Les deux ?
-lead: « On a dépensé 31 000 DH sur les 32 100 prévus, tout va bien. » Faux. À ce jour, le travail fait n'en vaut que 25 970.
+lead: « On a dépensé 31 000 DH sur les 32 100 prévus, tout va bien. » Faux. À ce jour, le travail fait n'en vaut que 25 970.
 but: Calculer CPI, SPI et prévoir le coût final.
 prep: Risques.
 Trois nombres, à la même date :
 @table Sigle | Question | Au jour 25
-PV, valeur prévue | Combien de travail aurait dû être fait ? | 32 100
-EV, valeur acquise | Combien est vraiment fait, au prix du budget ? | 25 970
-AC, coût réel | Combien a-t-on payé ? | 31 000
+PV, valeur prévue | Combien de travail aurait dû être fait ? | 32 100
+EV, valeur acquise | Combien est vraiment fait, au prix du budget ? | 25 970
+AC, coût réel | Combien a-t-on payé ? | 31 000
 @end
 = CPI = \frac{EV}{AC} \qquad SPI = \frac{EV}{PV} \qquad EAC = \frac{BAC}{CPI}
 @sim acquise
@@ -222,7 +222,7 @@ Pour un dirham payé, on obtient 0,84 dirham de travail. Et pour finir au budget
 ## Trois pièges
 - **Une grosse facture cache le reste.** Retire l'achat des composants : le SPI passe de 0,81 à 0,66.
 - **Le SPI revient toujours vers 1**, même pour un projet en retard, puisque tout finit par être fait. Vers la fin, regarde le retard en jours (projet 2).
-- **« 90 % fini »** est une opinion. Préfère 0 % au début et 100 % à la fin, ou 50/50.
+- **« 90 % fini »** est une opinion. Préfère 0 % au début et 100 % à la fin, ou 50/50.
 ? BAC 100, EV 40, AC 50, PV 45. CPI, SPI, coût final ? | 0,8 ; 0,89 ; 125.
 ? CPI 1,2 et SPI 0,7 : que se passe-t-il ? | Peu cher, mais très en retard. Il manque sans doute du monde sur le projet.
 
@@ -255,7 +255,7 @@ Accepté si :
   - arrêt en moins de 0,5 s, bac plein
   - reprise seulement après une action volontaire
 @end
-Bonne histoire : petite, testable, utile à elle seule. « Créer la base de données » n'en est pas une : personne ne peut s'en servir.
+Bonne histoire : petite, testable, utile à elle seule. « Créer la base de données » n'en est pas une : personne ne peut s'en servir.
 > **Le matériel ne se livre pas toutes les deux semaines.** Pour un robot, montre ce qui existe : une simulation, un prototype en carton, un seul axe qui bouge. L'important est le retour, pas la perfection.
 ? Le client veut ajouter une fonction au milieu du sprint. | Elle entre dans le backlog, à la place que lui donne le Product Owner. On la prendra au prochain sprint, sauf si l'objectif actuel n'a plus de sens.
 ? Une mêlée dure 40 minutes. Pourquoi ? | On y résout les problèmes. On devrait seulement les signaler, puis en parler à deux ou trois après.
@@ -263,13 +263,13 @@ Bonne histoire : petite, testable, utile à elle seule. « Créer la base de don
 lead: Pas de Gantt, d'accord. Mais le client demande quand même une date, et il a raison.
 but: Prévoir avec la vitesse passée.
 prep: Scrum. L'incertitude.
-Les **points** mesurent la taille relative : cette histoire est deux fois plus grosse que celle-là. La **vitesse** est le nombre de points finis par sprint. « Finis » : une histoire à 95 % compte zéro.
+Les **points** mesurent la taille relative : cette histoire est deux fois plus grosse que celle-là. La **vitesse** est le nombre de points finis par sprint. « Finis » : une histoire à 95 % compte zéro.
 @sim sprints
 @code 09_sprints.py
 Le calcul simple et la simulation donnent ici la même date, 7 sprints. La vraie leçon est dessous : **quatre points ajoutés par sprint coûtent deux sprints. Dix en coûtent huit.** Le périmètre qui grandit est bien plus dangereux que la vitesse qui varie.
 > Ne compare jamais la vitesse de deux équipes, et n'en fais jamais un objectif. Les points gonfleront, le travail non. C'est la **loi de Goodhart** : une mesure qui devient un but cesse d'être une bonne mesure.
 ? Reste 90 points, vitesses 10, 14, 12. Combien de sprints ? | $90/12 = 7{,}5$ : annonce 8, et 9 pour être prudent.
-? La vitesse a doublé en un mois. Bonne nouvelle ? | Vérifie : le plus souvent, les estimations ont gonflé, ou « fini » a changé de sens.
+? La vitesse a doublé en un mois. Bonne nouvelle ? | Vérifie : le plus souvent, les estimations ont gonflé, ou « fini » a changé de sens.
 # kanban | Kanban | Arrêter de commencer, commencer à finir
 lead: Une équipe de trois ouvre 24 cartes pour aller plus vite. Chacune met alors 45 jours au lieu de 3 et demi, et l'équipe finit moins de choses.
 but: Limiter le travail en cours et mesurer un délai.
@@ -286,7 +286,7 @@ La perte de 12 % par carte en trop est une hypothèse. Change-la : même à zér
 - Une limite par colonne. Colonne pleine ? On aide à finir, on ne commence pas.
 - Une carte bloquée reçoit un point rouge, et on s'en occupe d'abord.
 ? 12 cartes en cours, 4 finies par semaine. Délai ? | 3 semaines.
-? « À vérifier » est toujours pleine. Que faire ? | C'est le goulot. On aide à vérifier. Coder plus vite ne ferait qu'allonger la file.
+? « À vérifier » est toujours pleine. Que faire ? | C'est le goulot. On aide à vérifier. Coder plus vite ne ferait qu'allonger la file.
 # choisir | Choisir sa méthode | Prédictif, agile, ou un peu des deux
 lead: Personne ne construit un pont en sprints. Personne ne sait dessiner une application parfaite en six mois sur papier.
 but: Choisir une approche selon l'incertitude.
@@ -303,12 +303,12 @@ Risque principal | Livrer trop tard ce qui n'est plus voulu | Ne jamais finir
 À chaque étape de gauche répond un test à droite. **Écris le test en même temps que l'exigence** : c'est la meilleure idée du V, et elle vaut partout.
 ## Pour un robot : un mélange
 Mécanique et achats en Gantt, avec de vrais jalons, parce que les délais de livraison ne négocient pas. Logiciel en sprints, d'abord en simulation. Un rendez-vous commun à chaque jalon. Beaucoup d'entreprises font exactement cela.
-> « On est agiles » ne veut pas dire « sans plan ni documents ». Une équipe agile planifie **plus** souvent, pas moins.
+> « On est agiles » ne veut pas dire « sans plan ni documents ». Une équipe agile planifie **plus** souvent, pas moins.
 ? Un logiciel de freinage de train : V ou agile ? | Plutôt V : exigences stables, preuves obligatoires. Des itérations courtes restent possibles à l'intérieur, si la traçabilité suit.
 
 @part Les gens | La moitié invisible du métier.
 # equipe | L'équipe | Rôles, réunions, désaccords
-lead: Les projets étudiants échouent rarement sur une équation. Ils échouent sur « je croyais que c'était toi qui le faisais ».
+lead: Les projets étudiants échouent rarement sur une équation. Ils échouent sur « je croyais que c'était toi qui le faisais ».
 but: Répartir les responsabilités et mener une réunion utile.
 prep: Cadrer.
 ## Qui fait quoi : le RACI
@@ -321,7 +321,7 @@ Dossier | R | R | R | A
 @end
 **Un seul A par ligne**, toujours. Zéro A : personne ne s'en occupe. Deux A : chacun compte sur l'autre.
 ## Une réunion qui sert
-- Avant : un but écrit (« décider du moteur »), les documents, les personnes nécessaires seulement.
+- Avant : un but écrit (« décider du moteur »), les documents, les personnes nécessaires seulement.
 - Pendant : une personne garde le temps, une autre note.
 - Après, dans l'heure : **qui fait quoi pour quand**. Trois lignes.
 Une réunion d'une heure à six coûte une journée de travail. Si un message suffit, envoie un message.
@@ -332,7 +332,7 @@ Tension | Désaccords | Laisse parler, tranche s'il le faut
 Règles | Habitudes communes | Accompagne
 Performance | On avance | S'efface
 @end
-Face à un conflit, parle de **faits**, puis de leur **effet**, puis fais une **demande** : « La carte devait être prête mardi. Sans elle, Lina ne peut pas tester. Peux-tu me dire aujourd'hui ce qui bloque ? » Rien sur la personne.
+Face à un conflit, parle de **faits**, puis de leur **effet**, puis fais une **demande** : « La carte devait être prête mardi. Sans elle, Lina ne peut pas tester. Peux-tu me dire aujourd'hui ce qui bloque ? » Rien sur la personne.
 > Quelqu'un ne fait plus rien ? Parle-lui seul, tôt, en commençant par une question. Il y a souvent une raison, et parfois une grave.
 ? Deux membres veulent deux moteurs différents. Comment décider ? | Écrire les critères et leur poids avant de comparer, puis noter les deux. Si l'écart est faible, celui qui répond du lot décide.
 ? Pourquoi un seul A ? | Pour qu'une personne se réveille la nuit en y pensant. À deux, personne.
@@ -353,7 +353,7 @@ Coût      : 31 000 DH dépensés, fin estimée à 47 700 DH
 L'essentiel en premier, et une **décision à prendre**, avec une date. Un projet vert pendant cinq mois puis rouge la dernière semaine était rouge depuis longtemps.
 ## Accepter un changement
 @flow Demande::écrite | Effet::délai, coût, risque | Décision::par la bonne personne | Plan::mis à jour
-Ne dis ni oui ni non sur le moment. Dis : « Je te donne le prix demain. »
+Ne dis ni oui ni non sur le moment. Dis : « Je te donne le prix demain. »
 ## La qualité
 Prévenir coûte moins cher que corriger. Une revue à deux, une liste de contrôle, un essai chaque semaine sur le vrai robot. La boucle de Deming : **prévoir, faire, vérifier, ajuster**.
 ## Bien finir
@@ -362,7 +362,7 @@ Prévenir coûte moins cher que corriger. Une revue à deux, une liste de contr�
 - **Retour d'expérience**, une heure : ce qu'on garde, ce qu'on arrête, ce qu'on essaie. On cherche des causes, pas des coupables.
 - Remercier. Vraiment.
 > Note les durées **réelles** à côté des durées prévues. Ce petit fichier fera de toi le meilleur estimateur de ta promotion.
-? Le client dit au téléphone « ajoute juste un écran ». | Remercie, note, chiffre (délai, coût, risque), renvoie par écrit, et attends l'accord avant de commencer.
+? Le client dit au téléphone « ajoute juste un écran ». | Remercie, note, chiffre (délai, coût, risque), renvoie par écrit, et attends l'accord avant de commencer.
 ? Que doit contenir la première ligne d'un point d'avancement ? | L'état réel et la conséquence sur la promesse faite.
 
 @part Projets | Trois plans à faire vivre.
@@ -379,7 +379,7 @@ prep: L'incertitude. Risques.
 - Chance inférieure à 80 % ? Agis sur la première ligne du tableau, pas sur la plus longue tâche.
 - Écris la charte d'une page.
 **Réussi si** un ami comprend ton plan sans que tu parles.
-? La colonne « critique dans » affiche 100 % pour cinq tâches. Pourquoi ? | Elles sont sur tous les chemins : rien ne peut avancer en parallèle d'elles.
+? La colonne « critique dans » affiche 100 % pour cinq tâches. Pourquoi ? | Elles sont sur tous les chemins : rien ne peut avancer en parallèle d'elles.
 # tableau | Projet 2 : tableau de bord | Une page, une minute
 lead: Le robot est au jour 35. Le SPI vaut 0,95, presque parfait. Le projet a pourtant six jours de retard.
 but: Construire un tableau de bord et repérer un indicateur trompeur.
@@ -393,9 +393,9 @@ Les relevés sont inventés pour l'exercice. Remplace-les par les tiens, chaque 
 - Fixe à l'avance les seuils : orange sous 0,95, rouge sous 0,85.
 - Écris la phrase du haut : celle que lira un directeur pressé.
 **Réussi si** quelqu'un prend une décision grâce à ta page.
-? Le CPI reste vers 0,85 depuis le jour 10. Vas-tu finir au budget ? | Très peu probable. Un CPI stable aussi tôt annonce le coût final : ici, autour de 47 000 DH.
+? Le CPI reste vers 0,85 depuis le jour 10. Vas-tu finir au budget ? | Très peu probable. Un CPI stable aussi tôt annonce le coût final : ici, autour de 47 000 DH.
 # arbitrage | Projet 3 : le client est pressé | Quatre réponses chiffrées
-lead: « Jour 52, sinon 500 DH par jour de retard. » Payer, embaucher, réduire, ou espérer ?
+lead: « Jour 52, sinon 500 DH par jour de retard. » Payer, embaucher, réduire, ou espérer ?
 but: Comparer des options avec délai, coût et risque.
 prep: Accélérer. L'incertitude.
 @code projet3_arbitrage.py
@@ -422,7 +422,7 @@ prep: Toute la formation.
 ? 4. Cinq branches parallèles, chacune prête à temps à 80 %. Chance que l'assemblage démarre à l'heure ? | $0{,}8^5 = 33$ %.
 ? 5. BAC 200, PV 80, EV 60, AC 75. CPI, SPI, coût final estimé ? | 0,8 ; 0,75 ; 250.
 ? 6. Tu accélères de trois jours une tâche avec quatre jours de marge. Gain ? | Zéro.
-? 7. Risque : 40 %, 5 000 DH. Parade à 1 000 DH qui ramène à 15 %. Utile ? | 2 000 à 750 : on gagne 1 250 pour 1 000. Oui, de peu.
+? 7. Risque : 40 %, 5 000 DH. Parade à 1 000 DH qui ramène à 15 %. Utile ? | 2 000 à 750 : on gagne 1 250 pour 1 000. Oui, de peu.
 ? 8. 18 cartes en cours, 6 finies par semaine. Délai ? Et avec 9 cartes, même débit ? | 3 semaines, puis 1,5.
 ? 9. VAN positive à 8 %, négative à 15 %. Que sait-on du TRI ? | Il est entre 8 et 15 %.
 ? 10. Un membre annonce deux semaines de retard, la veille de la démonstration. Que faire d'abord ? | Protéger la promesse : que peut-on montrer sans sa partie ? Prévenir le client le jour même. Et plus tard, chercher pourquoi l'alerte est venue si tard.
